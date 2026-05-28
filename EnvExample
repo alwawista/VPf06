@@ -1,0 +1,6 @@
+BOT_TOKEN=your-telegram-bot-token
+PROXY_API_KEY=your-proxy-api-key
+
+# Optional models
+EMBED_MODEL=text-embedding-3-small
+CHAT_MODEL=gpt-5-mini-2025-08-07
